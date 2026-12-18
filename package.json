@@ -1,0 +1,39 @@
+{
+  "name": "student-api",
+  "version": "1.0.0",
+  "description": "Student Management REST API with Express, MongoDB, JWT Authentication, and React Frontend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "dev:memory": "node -e \"process.env.USE_IN_MEMORY_DB='true'; require('./server.js')\"",
+    "seed": "node seed.js",
+    "test:api": "node test-api.js"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "mongoose",
+    "jwt",
+    "rest-api",
+    "student-management"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-validator": "^7.3.2",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.6"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^12.0.0"
+  }
+}

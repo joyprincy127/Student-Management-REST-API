@@ -37,7 +37,10 @@ app.use(express.json({ limit: '100kb' }));
 
 // Health check endpoint (B1)
 app.get('/health', (_req, res) => {
-  res.status(200).json({ status: 'ok' });
+  res.status(200).json({
+    status: 'ok',
+    message: 'Student Management API is running',
+  });
 });
 
 // API routes

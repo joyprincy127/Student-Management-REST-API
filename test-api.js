@@ -180,8 +180,11 @@ async function runTests() {
     // 1. Health Check
     const health = await request('/health');
     assert.strictEqual(health.status, 200);
-    assert.deepStrictEqual(health.body, { status: 'ok' });
-    results.push('GET /health -> 200 OK {"status":"ok"}');
+    assert.deepStrictEqual(health.body, {
+      status: 'ok',
+      message: 'Student Management API is running',
+    });
+    results.push('GET /health -> 200 OK {"status":"ok","message":"Student Management API is running"}');
 
     // 2. Protected route without token -> 401
     const unauth = await request('/api/students');
